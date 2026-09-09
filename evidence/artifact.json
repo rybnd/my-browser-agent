@@ -1,0 +1,43 @@
+{
+  "artifactVersion": "1.0",
+  "capability": "standard_login",
+  "target": {
+    "url": "https://www.saucedemo.com/"
+  },
+  "inputs": {
+    "username": "string",
+    "password": "[REDACTED]"
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "target": {
+        "strategy": "css",
+        "selector": "#user-name"
+      },
+      "inputParam": "username"
+    },
+    {
+      "action": "fill",
+      "target": {
+        "strategy": "css",
+        "selector": "#password"
+      },
+      "inputParam": "password"
+    },
+    {
+      "action": "click",
+      "target": {
+        "strategy": "css",
+        "selector": "#login-button"
+      }
+    }
+  ],
+  "outputs": {
+    "loginSuccessful": "boolean"
+  },
+  "checkpoint": {
+    "type": "url",
+    "expected": "/inventory.html"
+  }
+}

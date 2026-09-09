@@ -1,0 +1,17 @@
+[2026-09-09T14:20:21.215Z] Starting iterative LLM-driven discovery agent loop...
+[2026-09-09T14:20:24.893Z] Navigating to https://www.saucedemo.com/...
+[2026-09-09T14:20:25.842Z] Target application loaded.
+[2026-09-09T14:20:25.844Z] --- Loop Iteration 1 ---
+[2026-09-09T14:20:26.199Z] Querying Groq LLM for next action...
+[2026-09-09T14:20:27.019Z] LLM Decision: Enter standard username (fill) -> #user-name
+[2026-09-09T14:20:28.635Z] --- Loop Iteration 2 ---
+[2026-09-09T14:20:28.678Z] Querying Groq LLM for next action...
+[2026-09-09T14:20:29.430Z] LLM Decision: Enter password for login (fill) -> #password
+[2026-09-09T14:20:30.982Z] --- Loop Iteration 3 ---
+[2026-09-09T14:20:30.992Z] Querying Groq LLM for next action...
+[2026-09-09T14:20:31.499Z] LLM Decision: click login button (click) -> #login-button
+[2026-09-09T14:20:33.319Z] --- Loop Iteration 4 ---
+[2026-09-09T14:20:33.320Z] Checkpoint reached: Successfully navigated to inventory page.
+[2026-09-09T14:20:34.328Z] Goal successfully achieved through iterative LLM discovery.
+[2026-09-09T14:20:34.334Z] Capability artifact saved to evidence/artifact.json.
+[2026-09-09T14:20:34.854Z] Discovery screenshot saved to evidence/discovery.png.
