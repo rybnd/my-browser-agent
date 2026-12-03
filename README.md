@@ -2,7 +2,7 @@
 
 **Hosted visual walkthrough:** [Open the browser-agent demo](https://rybnd.github.io/my-browser-agent/)
 
-The walkthrough uses a mock order portal to visualize capability discovery, typed task artifacts, deterministic replay, and human review when a selector changes. It does not call Groq or launch Playwright; use the project setup below to run the actual engine.
+The hosted control room includes a local conversational task planner, mock storefront and order records, review-before-action mode, safe autopilot, a DOM inspector, selector-drift pause and recovery, and JSON trace export. It uses no API key and sends no data off-page; its local planner is deterministic and does not call Groq or launch Playwright. Use the project setup below to run the actual engine.
 
 This repository contains a localized, deterministic browser automation engine leveraging Playwright and the Groq LLM API. It features AI-driven capability discovery, secure artifact generation, and human-in-the-loop escalation.
 
